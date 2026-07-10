@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IndoTender/thecompanyatlas",
+  "title": "The Company Atlas",
+  "description": "Global customs trade data and company registry. Search shipments, and look up legal entities.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/IndoTender/thecompanyatlas-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://thecompanyatlas.com/mcp/connect",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thecompanyatlas.com/mcp"
+    }
+  ]
+}
